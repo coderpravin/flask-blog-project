@@ -1,0 +1,1 @@
+A dynamic Flask-based blog application featuring post pages, contact form with SMTP email sending, Flask-WTF forms, validators, and Request API integration. Includes templates, static assets, responsive UI, and modular structure for scalable web development.
